@@ -1,0 +1,380 @@
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Montserrat', sans-serif;
+  color: #ffffff;
+  background-color: #ffffff;
+  overflow-x: hidden; 
+}
+
+.hero {
+  position: relative;
+  width: 1440px;
+  height: 789px; 
+  margin: 0 auto;
+  background: url("images/Rectangle1.jpg") center / cover no-repeat;
+}
+
+.hero-overlay {
+  position: absolute;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.25);
+  z-index: 1;
+}
+
+
+.hero-inner {
+  position: relative;
+  z-index: 2;
+  max-width: 1440px;
+  height: 789px;
+  margin: 0 auto; 
+  padding: 26px 160px 120px; 
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+.navbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.logo img {
+  height: 44px;
+  display: block;
+}
+
+.nav-links {
+  display: flex;
+  gap: 24px;
+}
+
+.nav-links a {
+  color: #ffffff;
+  text-decoration: none;
+  font-size: 14px;
+  font-weight: 500;
+  transition: color 0.2s;
+}
+
+.nav-links a.active,
+.nav-links a:hover {
+  color: #ffc700;
+}
+
+.hero-content {
+  margin: auto 0;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start; 
+}
+
+.title-block {
+  position: relative;
+  display: inline-block;
+  margin-bottom: 24px; 
+}
+
+.title-block h1 {
+  font-size: 72px;
+  font-weight: 700;
+  line-height: 1.05;
+  text-transform: uppercase;
+}
+
+.subtitle {
+  position: absolute;
+  right: 12px;
+  top: 58px;
+  color: #ffc700;
+  font-style: italic;
+  font-size: 36px;
+  font-weight: 500;
+}
+
+.outline-title {
+  font-size: 96px;
+  font-weight: 900;
+  line-height: 1;
+  color: transparent;
+  -webkit-text-stroke: 1.5px #ffffff;
+  margin-top: 8px;
+}
+
+.btn-primary {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  background: linear-gradient(92.71deg, #0499dd 0%, #17c1bc 100%);
+  color: #ffffff;
+  text-decoration: none;
+  padding: 16px 38px;
+  border-radius: 60px;
+  font-size: 14px;
+  font-weight: 700;
+}
+
+.social-sidebar {
+  position: absolute;
+  right: 160px; 
+  top: 50%;
+  transform: translateY(-50%);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 18px;
+}
+
+.social-sidebar img {
+  width: 22px;
+  height: 22px;
+  display: block;
+}
+
+.bottom-cards {
+  position: absolute;
+  right: 0; 
+  bottom: -75px; 
+  display: flex;
+  gap: 20px;
+}
+
+.card {
+  border-radius: 10px;
+  overflow: hidden;
+  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.25);
+}
+
+.card img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+.card-video {
+  position: relative;
+  width: 360px;
+  height: 227px;
+}
+
+.card-side {
+  width: 240px;
+  height: 227px;
+}
+
+.play-btn {
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  transform: translate(-50%, -50%);
+  width: 66px;
+  height: 66px;
+  border-radius: 50%;
+  border: 2px solid #ffc700;
+  background: rgba(255, 199, 0, 0.35);
+  color: #ffc700;
+  font-size: 20px;
+  cursor: pointer;
+}
+
+.excursions {
+  width: 100%;
+  padding: 130px 0 80px; 
+  margin: 0 auto;
+  margin-left: -170px;
+  background-color: #ffffff;
+  overflow: hidden; 
+}
+
+/* 1440px სამუშაო ჩარჩო */
+.excursions-inner {
+  max-width: 1440px;
+  margin: 0 auto;
+  padding-left: 160px; 
+  padding-right: 0;    
+}
+
+.section-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding-right: 160px; 
+  margin-bottom: 50px;
+}
+
+.section-header h2 {
+  font-size: 24px;
+  font-weight: 700;
+  color: #0499dd; 
+}
+
+.view-all {
+  font-size: 12px;
+  font-weight: 500;
+  color: #282828;
+  text-decoration: underline;
+}
+
+.cards-row {
+  display: flex;
+  gap: 20px;
+}
+
+.tour-card {
+  position: relative;
+  flex-shrink: 0; 
+  width: 360px;
+  height: 497px;
+  border-radius: 10px;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end; 
+}
+
+.card-bg {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  z-index: 1;
+}
+
+.card-gradient {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    180deg,
+    rgba(0, 0, 0, 0) 30%,
+    rgba(0, 0, 0, 0.85) 75%,
+    rgba(0, 0, 0, 0.95) 100%
+  );
+  z-index: 2;
+}
+
+.card-content {
+  position: relative;
+  z-index: 3;
+  padding: 24px 16px 32px;
+  color: #ffffff;
+}
+
+.tour-type {
+  display: block;
+  font-size: 12px;
+  font-weight: 500;
+  margin-bottom: 4px;
+  opacity: 0.9;
+}
+
+.card-content h3 {
+  font-size: 14px;
+  font-weight: 700;
+  color: #ffc700;
+  margin-bottom: 10px;
+}
+
+.tour-meta {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  font-size: 12px;
+  font-weight: 500;
+  margin-bottom: 16px;
+}
+
+.tour-desc {
+  font-size: 12px;
+  line-height: 1.45;
+  margin-bottom: 20px;
+  color: #ffffff;
+  display: -webkit-box;
+  -webkit-line-clamp: 5;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}
+
+.btn-card {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  background: linear-gradient(92.71deg, #0499dd 0%, #17c1bc 100%);
+  color: #ffffff;
+  text-decoration: none;
+  font-size: 12px;
+  font-weight: 700;
+  padding: 12px 42px;
+  border-radius: 40px;
+}
+
+.slider-controls {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  margin-top: 32px;
+}
+
+.arrow-btn {
+  background: none;
+  border: none;
+  font-size: 42px;
+  line-height: 1;
+  color: #d4d4d4; 
+  cursor: pointer;
+  transition: color 0.2s;
+}
+
+.arrow-btn.active,
+.arrow-btn:hover {
+  color: #0499dd;
+}
+
+.slider-controls {
+  display: flex;
+  align-items: center;
+  margin-top: 32px;
+}
+
+.slider-arrow {
+  background: transparent;
+  border: none;
+  padding: 0;
+  font-size: 38px;
+  line-height: 1;
+  color: #d4d4d4; 
+  cursor: pointer;
+  transition: color 0.2s ease, transform 0.2s ease;
+}
+
+.slider-arrow.prev {
+  margin-right: 18px;
+}
+
+.slider-arrow.is-active,
+.slider-arrow:hover {
+  color: #0499dd;
+}
+
+.slider-track {
+  position: relative;
+  flex: 1; 
+  height: 2px;
+  background-color: #d9d9d9; 
+  margin-left: 36px;
+  overflow: hidden;
+}
+
+.slider-progress {
+  height: 100%;
+  background-color: #0499dd; 
+  transition: width 0.3s ease;
+}
